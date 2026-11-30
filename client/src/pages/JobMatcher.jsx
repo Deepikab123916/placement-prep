@@ -59,7 +59,7 @@ function JobMatcher() {
       formData.append("resume", file);
       formData.append("jobDescription", jobDescription);
 
-      const response = await fetch("/api/job-matcher/match", {
+     const response = await fetch(`${import.meta.env.VITE_API_URL}/api/job-matcher/match`, {
         method: "POST",
         headers: {
           Authorization: `Bearer ${getToken()}`,

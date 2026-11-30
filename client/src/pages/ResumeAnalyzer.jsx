@@ -52,7 +52,7 @@ function ResumeAnalyzer() {
       const formData = new FormData();
       formData.append("resume", file);
 
-      const response = await fetch("/api/resume/analyze", {
+      const response = await fetch(`${import.meta.env.VITE_API_URL}/api/resume/analyze`, {
         method: "POST",
         headers: {
           Authorization: `Bearer ${getToken()}`,
