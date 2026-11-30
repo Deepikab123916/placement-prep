@@ -1,4 +1,6 @@
-# 🚀 Placement Prep – AI-Assisted Placement Preparation Platform
+🚀 **Live Demo:** https://placement-prep-ruddy.vercel.app/
+
+💻 **GitHub Repository:** https://github.com/Deepikab123916/placement-prep# 🚀 Placement Prep – AI-Assisted Placement Preparation Platform
 
 Placement Prep is a full-stack web application designed to help students prepare for technical interviews and placement opportunities through AI-assisted learning, coding practice, resume analysis, and job application management.
 
