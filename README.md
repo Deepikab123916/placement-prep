@@ -3,7 +3,9 @@
 Placement Prep is a full-stack web application designed to help students prepare for technical interviews and placement opportunities through AI-assisted learning, coding practice, resume analysis, and job application management.
 
 The platform brings essential placement preparation tools together in one place, helping students organize their preparation and track their progress.
+## 📸 Application Preview
 
+![Placement Prep Dashboard](screenshots/dashboard.png)
 ## ✨ Features
 
 ### 1. User Authentication
