@@ -5,7 +5,21 @@ Placement Prep is a full-stack web application designed to help students prepare
 The platform brings essential placement preparation tools together in one place, helping students organize their preparation and track their progress.
 ## 📸 Application Preview
 
+### Dashboard
 ![Placement Prep Dashboard](screenshots/dashboard.png)
+
+### DSA Practice
+![DSA Practice](screenshots/dsa-practice.png)
+
+### Online Code Editor
+![Online Code Editor](screenshots/code-editor.png)
+
+### Resume Analyzer
+![Resume Analyzer](screenshots/resume-analyzer.png)
+
+### Job Application Tracker
+![Job Application Tracker](screenshots/job-tracker.png)
+
 ## ✨ Features
 
 ### 1. User Authentication
